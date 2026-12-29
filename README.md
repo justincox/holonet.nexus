@@ -24,6 +24,10 @@ Plain HTML, CSS, and vanilla JS. No build step, no dependencies. Deployed via Gi
 
 ## Changelog
 
+### 2026-12-29 | 1.5 | The Signal Restored Edit
+- Interview card now uses the `interview` tag (renamed from `write-now`), and the featured card uses Ghost's own featured flag (the `featured` tag is gone). Both had been empty, which forced the status to "Offline".
+- The latest-post card leaves interviews out again.
+
 ### 2026-03-24 | 1.4 | The Expanded Dispatches Edit
 - Added Latest Interview card (fetches most recent `write-now` post) and Latest Review card (fetches most recent `reviews` post) to the Dispatches section.
 - Updated Ghost Content API key.

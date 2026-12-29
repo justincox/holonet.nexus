@@ -334,7 +334,7 @@
             apiKey +
             "&limit=1&include=tags" +
             "&fields=id,title,excerpt,feature_image,url,primary_tag" +
-            "&filter=primary_tag:-[reviews,write-now]";
+            "&filter=primary_tag:-[reviews,interview]";
 
           latestPromise = fetch(latestUrl)
             .then(function (res) {
@@ -364,7 +364,7 @@
               apiKey +
               "&limit=100" +
               "&fields=id,title,excerpt,feature_image,url" +
-              "&filter=tag:featured";
+              "&filter=featured:true";
 
             fetch(featuredUrl)
               .then(function (res) {
@@ -401,7 +401,7 @@
             apiKey +
             "&limit=1" +
             "&fields=id,title,excerpt,feature_image,url" +
-            "&filter=primary_tag:write-now";
+            "&filter=primary_tag:interview";
 
           fetch(interviewUrl)
             .then(function (res) {
